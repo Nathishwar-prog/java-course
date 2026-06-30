@@ -1,0 +1,51 @@
+Beginner Questions :
+Find maximum
+Find minimum
+Sum of array
+Average
+Reverse array
+Count even/odd
+Second largest
+Frequency of elements
+Linear search
+Check sorted
+
+Intermediate Questions :
+Left rotation
+Right rotation
+Move zeros
+Remove duplicates (sorted)
+Merge arrays
+Prefix sum
+Running sum
+Leaders in array
+Missing number
+Majority element
+Kadane's algorithm
+
+
+Advanced Questions : 
+Sliding Window
+Two Pointers
+Binary Search
+Dutch National Flag
+Merge Intervals
+Next Permutation
+Trapping Rain Water
+Product Except Self
+Spiral Matrix
+Maximum Product Subarray
+
+Master Patterns : 
+Master these patterns to solve most interview questions:
+
+Traversal
+Frequency Counting
+Prefix Sum
+Sliding Window
+Two Pointers
+Binary Search
+Sorting + Scanning
+Hashing with Arrays
+Matrix Traversal
+Cyclic Sort
